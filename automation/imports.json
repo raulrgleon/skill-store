@@ -1,6 +1,101 @@
 {
   "runs": [
     {
+      "date": "2026-12-03",
+      "added": [
+        {
+          "id": "design-mobile-apps",
+          "source": "designed-by-ai/skills/design-mobile-apps",
+          "installs": 1800000,
+          "files": 8,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "media-use",
+          "source": "heygen-com/hyperframes/media-use",
+          "installs": 1700000,
+          "files": 61,
+          "license": "Apache-2.0",
+          "spanish": true
+        },
+        {
+          "id": "hyperframes-registry",
+          "source": "heygen-com/hyperframes/hyperframes-registry",
+          "installs": 1500000,
+          "files": 14,
+          "license": "Apache-2.0",
+          "spanish": true
+        },
+        {
+          "id": "prototype",
+          "source": "mattpocock/skills/prototype",
+          "installs": 1100000,
+          "files": 5,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "triage",
+          "source": "mattpocock/skills/triage",
+          "installs": 1100000,
+          "files": 5,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "ai-video-generation",
+          "source": "101-skills/superpowers/ai-video-generation",
+          "installs": 1100000,
+          "files": 1,
+          "license": "NOASSERTION",
+          "spanish": true
+        },
+        {
+          "id": "codebase-design",
+          "source": "mattpocock/skills/codebase-design",
+          "installs": 1000000,
+          "files": 5,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "teach",
+          "source": "mattpocock/skills/teach",
+          "installs": 1000000,
+          "files": 7,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "diagnosing-bugs",
+          "source": "mattpocock/skills/diagnosing-bugs",
+          "installs": 1000000,
+          "files": 4,
+          "license": "MIT",
+          "spanish": true
+        },
+        {
+          "id": "remotion-best-practices",
+          "source": "remotion-dev/skills/remotion-best-practices",
+          "installs": 985400,
+          "files": 60,
+          "license": "NOASSERTION",
+          "spanish": true
+        }
+      ],
+      "skipped": [
+        {
+          "source": "site/uizze.sh/ui-taste",
+          "reason": "GitHub 404 en /repos/site/uizze.sh"
+        },
+        {
+          "source": "heygen-com/hyperframes/hyperframes-animation",
+          "reason": "no se encontró su SKILL.md en el repositorio"
+        }
+      ]
+    },
+    {
       "date": "2026-10-05",
       "added": [
         {
@@ -87,5 +182,5 @@
       "skipped": []
     }
   ],
-  "lastRun": "2026-10-05"
+  "lastRun": "2026-12-03"
 }

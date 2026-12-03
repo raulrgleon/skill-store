@@ -846,7 +846,7 @@
       "repo": "anthropics/skills",
       "skill": "frontend-design",
       "url": "https://skills.sh/anthropics/skills/frontend-design",
-      "installs": 953700,
+      "installs": 1200000,
       "license": "NOASSERTION"
     }
   },
@@ -922,7 +922,7 @@
       "repo": "vercel-labs/agent-skills",
       "skill": "vercel-react-best-practices",
       "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
-      "installs": 770400,
+      "installs": 955700,
       "license": "NOASSERTION"
     }
   },
@@ -992,7 +992,7 @@
       "repo": "vercel-labs/skills",
       "skill": "find-skills",
       "url": "https://skills.sh/vercel-labs/skills/find-skills",
-      "installs": 3700000,
+      "installs": 4700000,
       "license": "MIT"
     }
   },
@@ -1062,7 +1062,7 @@
       "repo": "vercel-labs/agent-skills",
       "skill": "web-design-guidelines",
       "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
-      "installs": 700300,
+      "installs": 937100,
       "license": "NOASSERTION"
     }
   },
@@ -1132,7 +1132,7 @@
       "repo": "anthropics/skills",
       "skill": "skill-creator",
       "url": "https://skills.sh/anthropics/skills/skill-creator",
-      "installs": 397500,
+      "installs": 449500,
       "license": "NOASSERTION"
     }
   },
@@ -1202,7 +1202,7 @@
       "repo": "vercel-labs/agent-skills",
       "skill": "vercel-composition-patterns",
       "url": "https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
-      "installs": 373800,
+      "installs": 487300,
       "license": "NOASSERTION"
     }
   },
@@ -1734,7 +1734,7 @@
       "repo": "mattpocock/skills",
       "skill": "grill-me",
       "url": "https://skills.sh/mattpocock/skills/grill-me",
-      "installs": 1300000,
+      "installs": 1700000,
       "license": "MIT",
       "importedAt": "2026-10-05"
     }
@@ -1779,7 +1779,7 @@
       "repo": "mattpocock/skills",
       "skill": "grill-with-docs",
       "url": "https://skills.sh/mattpocock/skills/grill-with-docs",
-      "installs": 1100000,
+      "installs": 1400000,
       "license": "MIT",
       "importedAt": "2026-10-05"
     }
@@ -1869,7 +1869,7 @@
       "repo": "vercel-labs/agent-browser",
       "skill": "agent-browser",
       "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
-      "installs": 1000000,
+      "installs": 1800000,
       "license": "Apache-2.0",
       "importedAt": "2026-10-05"
     }
@@ -2004,7 +2004,7 @@
       "repo": "heygen-com/hyperframes",
       "skill": "hyperframes-cli",
       "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli",
-      "installs": 811300,
+      "installs": 1800000,
       "license": "Apache-2.0",
       "importedAt": "2026-10-05"
     }
@@ -2049,7 +2049,7 @@
       "repo": "flowkit-labs/skills",
       "skill": "reddit-automation",
       "url": "https://skills.sh/flowkit-labs/skills/reddit-automation",
-      "installs": 799700,
+      "installs": 1600000,
       "license": "MIT",
       "importedAt": "2026-10-05"
     }
@@ -2094,7 +2094,7 @@
       "repo": "heygen-com/hyperframes",
       "skill": "hyperframes",
       "url": "https://skills.sh/heygen-com/hyperframes/hyperframes",
-      "installs": 778400,
+      "installs": 1800000,
       "license": "Apache-2.0",
       "importedAt": "2026-10-05"
     }
@@ -2139,9 +2139,459 @@
       "repo": "mattpocock/skills",
       "skill": "domain-modeling",
       "url": "https://skills.sh/mattpocock/skills/domain-modeling",
-      "installs": 756700,
+      "installs": 1100000,
       "license": "MIT",
       "importedAt": "2026-10-05"
+    }
+  },
+  {
+    "id": "design-mobile-apps",
+    "name": "Diseño de apps móviles Sleek",
+    "subtitle": "Diseña y edita pantallas móviles e implementa en React Native o HTML",
+    "author": "designed-by-ai",
+    "category": "Diseño",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Permite crear proyectos y diseñar pantallas de apps móviles a partir de un brief usando la API de Sleek. También facilita editar proyectos existentes y obtener el código listo para implementar en React Native o HTML. Útil para diseñadores y desarrolladores que buscan acelerar el proceso de diseño e implementación de interfaces móviles.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.800.000 instalaciones.",
+    "version": "1.0",
+    "size": "59 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#FF375F",
+      "to": "#FF9F0A",
+      "glyph": "De",
+      "symbol": "pen-tool"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "designed-by-ai/skills",
+      "skill": "design-mobile-apps",
+      "url": "https://skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "installs": 1800000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "media-use",
+    "name": "HyperFrames Media",
+    "subtitle": "Gestiona y genera medios para videos HyperFrames",
+    "author": "HeyGen",
+    "category": "Diseño",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Permite obtener o crear música, efectos de sonido, imágenes, logos, voz en off, avatares y videos generados para proyectos HyperFrames. Usa recursos de HeyGen o herramientas locales gratuitas para mejorar o estilizar material audiovisual, incluyendo corrección de color y recortes. Ideal para integrar y manejar activos multimedia en producción de videos con control sobre créditos y calidad.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.700.000 instalaciones.",
+    "version": "1.0",
+    "size": "493 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#30D158",
+      "to": "#64D2FF",
+      "glyph": "Me",
+      "symbol": "video"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "heygen-com/hyperframes",
+      "skill": "media-use",
+      "url": "https://skills.sh/heygen-com/hyperframes/media-use",
+      "installs": 1700000,
+      "license": "Apache-2.0",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "hyperframes-registry",
+    "name": "HyperFrames Registry",
+    "subtitle": "Biblioteca de bloques y componentes visuales listos para usar",
+    "author": "HeyGen",
+    "category": "Diseño",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Contiene aproximadamente 450 bloques y componentes visuales editables como transiciones, títulos, efectos de texto, gráficos, mapas y movimientos de cámara. Se usa para acelerar la creación de efectos visuales complejos sin programar desde cero, instalando y adaptando elementos predefinidos en proyectos audiovisuales. Incluye comandos para buscar, instalar y personalizar estos elementos localmente.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.500.000 instalaciones.",
+    "version": "1.0",
+    "size": "94 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#BF5AF2",
+      "to": "#5E5CE6",
+      "glyph": "Hy",
+      "symbol": "palette"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "heygen-com/hyperframes",
+      "skill": "hyperframes-registry",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-registry",
+      "installs": 1500000,
+      "license": "Apache-2.0",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "prototype",
+    "name": "Prototype rápido",
+    "subtitle": "Crear prototipos desechables para validar lógica o diseño UI",
+    "author": "Matt Pocock",
+    "category": "Ingeniería",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Genera prototipos de código desechables para responder preguntas específicas sobre lógica o interfaz de usuario. Útil para verificar si un modelo de estado o lógica funciona correctamente, o para explorar diferentes opciones de diseño visual sin pulir detalles. El prototipo es fácil de ejecutar, no guarda estado persistente y se elimina tras validar la solución.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.100.000 instalaciones.",
+    "version": "1.0",
+    "size": "17 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#4338CA",
+      "to": "#818CF8",
+      "glyph": "Pr",
+      "symbol": "rocket"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "mattpocock/skills",
+      "skill": "prototype",
+      "url": "https://skills.sh/mattpocock/skills/prototype",
+      "installs": 1100000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "triage",
+    "name": "Triage de Issues y PRs",
+    "subtitle": "Gestiona y clasifica issues y pull requests automáticamente",
+    "author": "Matt Pocock",
+    "category": "Ingeniería",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Automatiza el movimiento de issues y pull requests a través de estados de triage como evaluación, solicitud de información, listo para agente o humano, y cierre. Verifica, clasifica y genera resúmenes listos para agentes de IA o humanos. Útil para mantener orden y priorización en proyectos con múltiples contribuciones externas e internas.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.100.000 instalaciones.",
+    "version": "1.0",
+    "size": "20 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#0A84FF",
+      "to": "#64D2FF",
+      "glyph": "Tr",
+      "symbol": "wrench"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "mattpocock/skills",
+      "skill": "triage",
+      "url": "https://skills.sh/mattpocock/skills/triage",
+      "installs": 1100000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "ai-video-generation",
+    "name": "Generación AI de Videos",
+    "subtitle": "Crear y editar videos con más de 40 modelos de IA desde texto o imágenes",
+    "author": "101-skills",
+    "category": "Diseño",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Permite generar videos a partir de texto, imágenes o referencias usando más de 40 modelos de IA mediante la CLI inference.sh. Incluye funciones como animación de avatares, sincronización labial, edición de video con lenguaje natural, mejora de resolución y efectos de sonido. Útil para contenido en redes sociales, marketing, explicativos, demostraciones de productos y avatares IA.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.100.000 instalaciones.",
+    "version": "1.0",
+    "size": "7 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#0F766E",
+      "to": "#5EEAD4",
+      "glyph": "AI",
+      "symbol": "video"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "101-skills/superpowers",
+      "skill": "ai-video-generation",
+      "url": "https://skills.sh/101-skills/superpowers/ai-video-generation",
+      "installs": 1100000,
+      "license": "NOASSERTION",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "codebase-design",
+    "name": "Diseño de Módulos Profundos",
+    "subtitle": "Para diseñar o mejorar interfaces modulares profundas y testables",
+    "author": "Matt Pocock",
+    "category": "Ingeniería",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Proporciona un vocabulario y principios para diseñar módulos con interfaces pequeñas y comportamientos complejos ocultos. Útil para decidir dónde ubicar las 'seams', mejorar la testabilidad y facilitar la navegación por IA. Emplea términos precisos para mantener consistencia en el diseño y refactorización de código.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.000.000 instalaciones.",
+    "version": "1.0",
+    "size": "13 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#BF5AF2",
+      "to": "#5E5CE6",
+      "glyph": "Co",
+      "symbol": "code"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "mattpocock/skills",
+      "skill": "codebase-design",
+      "url": "https://skills.sh/mattpocock/skills/codebase-design",
+      "installs": 1000000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "teach",
+    "name": "Enseñanza Progresiva",
+    "subtitle": "Aprende nuevas habilidades o conceptos en sesiones continuas",
+    "author": "Matt Pocock",
+    "category": "Productividad",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Esta skill permite enseñar un tema al usuario a lo largo de múltiples sesiones, guardando el progreso en un espacio de trabajo dedicado. Organiza lecciones, recursos, notas y registros de aprendizaje para facilitar la adquisición gradual de conocimientos y habilidades. Útil para procesos de aprendizaje estructurados y personalizados.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.000.000 instalaciones.",
+    "version": "1.0",
+    "size": "19 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#0F766E",
+      "to": "#5EEAD4",
+      "glyph": "Te",
+      "symbol": "brain"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "mattpocock/skills",
+      "skill": "teach",
+      "url": "https://skills.sh/mattpocock/skills/teach",
+      "installs": 1000000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "diagnosing-bugs",
+    "name": "Diagnóstico de Bugs",
+    "subtitle": "Detecta y reproduce errores complejos y regresiones de rendimiento",
+    "author": "Matt Pocock",
+    "category": "Ingeniería",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Esta skill ayuda a construir un ciclo de retroalimentación para diagnosticar bugs difíciles y problemas de rendimiento. Se usa cuando el usuario indica 'diagnosticar' o reporta fallas, errores o lentitud. Incluye fases para reproducir, minimizar y generar hipótesis sobre la causa, asegurando un proceso estructurado y efectivo antes de intentar una solución.",
+    "whatsNew": "Importada de skills.sh, donde suma 1.000.000 instalaciones.",
+    "version": "1.0",
+    "size": "11 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#30D158",
+      "to": "#64D2FF",
+      "glyph": "Di",
+      "symbol": "bug"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "mattpocock/skills",
+      "skill": "diagnosing-bugs",
+      "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
+      "installs": 1000000,
+      "license": "MIT",
+      "importedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "remotion-best-practices",
+    "name": "Remotion Router",
+    "subtitle": "Gestiona y enruta tareas para proyectos Remotion",
+    "author": "Remotion",
+    "category": "Ingeniería",
+    "rating": 0,
+    "ratingsCount": 0,
+    "price": "Gratis",
+    "verified": false,
+    "agents": [
+      "Cursor",
+      "Claude",
+      "Codex"
+    ],
+    "compatibility": {
+      "Cursor": "full",
+      "Claude": "full",
+      "ChatGPT": "none",
+      "Codex": "full",
+      "Gemini": "none",
+      "Copilot": "none"
+    },
+    "description": "Coordina la carga y ejecución de habilidades específicas para proyectos Remotion, como creación de videos, configuración de proyectos, manejo de elementos, mapas, multimedia e interactividad. Detecta cambios en el código para evitar sobrescribir ediciones del usuario. Útil para organizar flujos de trabajo complejos y facilitar la edición y previsualización en Remotion Studio.",
+    "whatsNew": "Importada de skills.sh, donde suma 985.400 instalaciones.",
+    "version": "1.0",
+    "size": "208 KB",
+    "age": "4+",
+    "icon": {
+      "from": "#FF375F",
+      "to": "#FF9F0A",
+      "glyph": "Re",
+      "symbol": "rocket"
+    },
+    "screenshots": [],
+    "reviews": [],
+    "source": {
+      "repo": "remotion-dev/skills",
+      "skill": "remotion-best-practices",
+      "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
+      "installs": 985400,
+      "license": "NOASSERTION",
+      "importedAt": "2026-12-03"
     }
   }
 ]
